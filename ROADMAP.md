@@ -1,40 +1,41 @@
-Welcome to the vie-publique.sn wiki!
+Bienvenu sur le wiki vie-publique.sn wiki!
 
-- Objectifs :
+Plateforme citoyenne dédiée à la promotion de la transparence et de l'accessibilité à l'information publique au Sénégal. 
 
-  - simplifier l'accès aux rapports des corps de contrôle
-  - vulgariser les infos qu'elles contiennent
-  - participer à combattre la corruption
+C'est une plateforme citoyenne, collective, ouverte et open source visant à rendre accessible au grand public les information publiques (rapports d'audit, budget, journal officiel, code général, nominations etc.).
 
-- Fonctionalités
+Ce projet n'est pas affilié à aucun gouvernement ou organisation politique. 
 
-  - centraliser les rapports provenant de ofnac, ige, cours des comptes et armp
-  - télécharger les rapports
-  - consulter le résumé d'un rapport
-  - consulter un résumé affaires traités et personnes incriminées sur un rapport
-  - lister les personnalités publiques épinglées
+## Objectifs :
+  - simplifier l'accès aux informations publiques officiels
+  - vulgariser les information gouvernementale
+  - participer à la bonne gouvernance et au combat contre la corruption
 
-- ROADMAP
+## Fonctionnalités
 
-  - V0 MVP
-    - feat: liste des personnes épinglées
-    - feat: intégrer un suivi des dossier évoqués dans les rapports
-    - fix: stockage des pdfs, migrer vers un storage externe
-    - fix: stockage des data, migrer vers une bdd externe
-    - fix: restructuration du schémas données (rapports, personnes épinglées …)
-    - optimisations: SEO, configurer les keyword, metadata, sitemap, robots.txt
-    - optimisation: performance, SSR, Cache, CDN, Lazy loading, infinite scroll & pagination…
-    - optimisation: UI/UX, charte graphique, navigation
-    - code: analyse de la qualité de code avec [sonarcloud](https://www.sonarsource.com/) gratuit pour les projets open source
-  - V1
+  - Rapports provenant de ofnac, ige, centif, cours des comptes et armp
+>   - télécharger les rapports
+>   - consulter le résumé d'un rapport
+>   - consulter un résumé affaires traités et personnes incriminées sur un rapport
+>   - lister les personnalités publiques épinglées
 
-    - feat: liste des scandales financiers ?
-    - feat: répertorier l'ensemble des actes administratifs et ministériels de la république du Sénégal. liste des décrets officiels ?
-    - feat: liste des sites internet publics du Sénégal ?
-    - feat: newletters
+## ROADMAP
 
-  - V2
-    - Espace administration: pour se connecter et gérer les rapports (upload, mis à jour, résumé ...)
-    - Espace blog: pour publier des articles sur l'évolution des rapport d'enquêtes
-    - Hosting: migrer l’hébergement au Sénégal (datacenter orange ? )
-    - Analytics : monitoring des évènements utilisateurs (téléchargement, recherche)
+    - [x] feat: rapports
+    - [x] feat: nominations
+    - [x] feat: journal officiel, actes administratifs, décrets
+    - [x] feat: code général
+    - [x] feat: quiz
+    - [x] feat: liste des sites internet publics du Sénégal
+    - [ ] fix: stockage des pdfs, migrer vers un storage externe
+    - [ ] fix: stockage des data, migrer vers une bdd externe
+    - [ ] fix: restructuration du schémas données (rapports, personnes épinglées …)
+    - [ ] optimisations: SEO, configurer les keyword, metadata, sitemap, robots.txt
+    - [ ] optimisation: performance, SSR, Cache, CDN, Lazy loading, infinite scroll & pagination…
+    - [ ] optimisation: UI/UX, charte graphique, navigation
+    - [ ] code: analyse de la qualité de code avec [sonarcloud](https://www.sonarsource.com/) gratuit pour les projets open source
+    - [ ] feat: newletters
+    - [ ] Espace administration: pour se connecter et gérer les rapports (upload, mis à jour, résumé ...)
+    - [ ] Espace blog: pour publier des articles sur l'évolution des rapport d'enquêtes
+    - [ ] Hosting: migrer l’hébergement au Sénégal (datacenter orange ? )
+    - [ ] Analytics : monitoring des évènements utilisateurs (téléchargement, recherche)
