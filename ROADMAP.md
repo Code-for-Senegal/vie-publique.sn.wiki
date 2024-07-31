@@ -11,17 +11,11 @@ Ce projet n'est pas affilié à aucun gouvernement ou organisation politique.
   - vulgariser les information gouvernementale
   - participer à la bonne gouvernance et au combat contre la corruption
 
-## Fonctionnalités
 
-  - Rapports provenant de ofnac, ige, centif, cours des comptes et armp
->   - télécharger les rapports
->   - consulter le résumé d'un rapport
->   - consulter un résumé affaires traités et personnes incriminées sur un rapport
->   - lister les personnalités publiques épinglées
+## Fonctionnalités et ROADMAP
 
-## ROADMAP
-
-    - [x] feat: rapports
+    - [x] feat: rapports (ofnac, ige, centif, cours des comptes et armp)
+    - [ ] lister les personnalités publiques épinglées (deprecated) 
     - [x] feat: nominations
     - [x] feat: journal officiel, actes administratifs, décrets
     - [x] feat: code général
