@@ -35,6 +35,7 @@ Ce projet n'est pas affilié à aucun gouvernement ou organisation politique.
     - [ ] Analytics : monitoring des évènements utilisateurs (téléchargement, recherche)
 
 Idées 
+    - [ ] app mobile
     - [ ] décisions de justice  https://x.com/underkhoundou/status/1818556709666775198
     - [ ] communiqué de conseil des ministres
     - [ ] rapport budget des Agences
