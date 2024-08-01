@@ -34,7 +34,7 @@ Ce projet n'est pas affilié à aucun gouvernement ou organisation politique.
     - [ ] Hosting: migrer l’hébergement au Sénégal (datacenter orange ? )
     - [ ] Analytics : monitoring des évènements utilisateurs (téléchargement, recherche)
 
-Idées 
+## Idées 
     - [ ] app mobile
     - [ ] décisions de justice  https://x.com/underkhoundou/status/1818556709666775198
     - [ ] communiqué de conseil des ministres
