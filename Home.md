@@ -2,7 +2,7 @@ Bienvenu sur le wiki vie-publique.sn wiki!
 
 Plateforme citoyenne dédiée à la promotion de la transparence et de l'accessibilité à l'information publique au Sénégal. 
 
-C'est une plateforme citoyenne, collective, ouverte et open source visant à rendre accessible au grand public les information publiques (rapports d'audit, budget, journal officiel, code général, nominations etc.).
+C'est une plateforme citoyenne, collective, ouverte et open source visant à rendre accessible au grand public les informations publiques (rapports d'audit, budget, journal officiel, code général, nominations etc.).
 
 Ce projet n'est pas affilié à aucun gouvernement ou organisation politique. 
 
